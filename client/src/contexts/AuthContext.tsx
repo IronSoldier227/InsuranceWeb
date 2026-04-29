@@ -62,6 +62,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     init().finally(() => setIsInitialized(true));
   }, []);
 
+  // Устанавливаем тему в зависимости от роли пользователя
+  useEffect(() => {
+    if (role) {
+      document.documentElement.setAttribute('data-theme', role);
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+  }, [role]);
+
   const login = async (email: string, password: string): Promise<void> => {
     const { accessToken } = await apiClient.post<TokenResponse>('/api/auth/login', {
       email,

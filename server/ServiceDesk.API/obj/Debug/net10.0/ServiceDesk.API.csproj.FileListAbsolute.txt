@@ -142,3 +142,4 @@ N:\Автострахование\server\ServiceDesk.API\obj\Debug\net10.0\refin
 N:\Автострахование\server\ServiceDesk.API\obj\Debug\net10.0\ServiceDesk.API.pdb
 N:\Автострахование\server\ServiceDesk.API\obj\Debug\net10.0\ServiceDesk.API.genruntimeconfig.cache
 N:\Автострахование\server\ServiceDesk.API\obj\Debug\net10.0\ref\ServiceDesk.API.dll
+N:\Автострахование\server\ServiceDesk.API\obj\Debug\net10.0\ServiceDesk.API.sourcelink.json

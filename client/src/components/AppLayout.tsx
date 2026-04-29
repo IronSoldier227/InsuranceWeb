@@ -1,4 +1,4 @@
-import { Layout, Menu, Button, Typography, Space, theme } from "antd";
+import { Layout, Menu, Button, Typography, Space } from "antd";
 import { Outlet, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
 
@@ -25,9 +25,6 @@ export default function AppLayout() {
     const { user, role, logout } = useAuth();
     const navigate = useNavigate();
     const location = useLocation();
-    const {
-        token: { colorBgContainer },
-    } = theme.useToken();
 
     const menuItems =
         role === "Customer"
@@ -51,6 +48,7 @@ export default function AppLayout() {
                     alignItems: "center",
                     justifyContent: "space-between",
                     padding: "0 24px",
+                    background: "var(--accent)",
                 }}
             >
                 <Typography.Title level={4} style={{ color: "white", margin: 0 }}>
@@ -67,20 +65,21 @@ export default function AppLayout() {
             </Header>
 
             <Layout>
-                <Sider width={220} style = {{background: colorBgContainer}}>
+                <Sider width={220} style={{ background: "var(--bg)" }}>
                     <Menu
                         mode="inline"
                         selectedKeys={[location.pathname]}
                         style={{ height: "100%", borderRight: 0 }}
                         items={menuItems}
                         onClick={({ key }) => navigate(key)}
+                        theme="light"
                     />
                 </Sider>
 
                 <Layout style={{ padding: "24px" }}>
                     <Content
                         style={{
-                            background: colorBgContainer,
+                            background: "var(--bg)",
                             borderRadius: 8,
                             padding: 24,
                             minHeight: 360,
