@@ -62,7 +62,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     init().finally(() => setIsInitialized(true));
   }, []);
 
-  // Устанавливаем тему в зависимости от роли пользователя
   useEffect(() => {
     if (role) {
       document.documentElement.setAttribute('data-theme', role);

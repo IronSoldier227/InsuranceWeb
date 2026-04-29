@@ -18,6 +18,11 @@ const usersKey = ['users'] as const;
 
 const ROLES = ['Customer', 'Manager'] as const;
 
+const ROLE_LABELS: Record<string, string> = {
+  Customer: 'Клиент',
+  Manager: 'Менеджер',
+};
+
 export default function UsersPage() {
   const queryClient = useQueryClient();
   const [messageApi, contextHolder] = message.useMessage();
@@ -34,7 +39,7 @@ export default function UsersPage() {
       apiClient.put<UserDto>(`/api/users/${id}/role`, { role }),
     onSuccess: (_, variables) => {
       queryClient.invalidateQueries({ queryKey: usersKey });
-      messageApi.success('Role updated');
+      messageApi.success('Роль обновлена');
       setLocalRoles((prev) => {
         const next = { ...prev };
         delete next[variables.id];
@@ -70,7 +75,7 @@ export default function UsersPage() {
           <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
             <Select
               value={selectedRole}
-              options={ROLES.map((r) => ({ value: r, label: r }))}
+              options={ROLES.map((r) => ({ value: r, label: ROLE_LABELS[r] }))}
               style={{ width: 120 }}
               disabled={isPendingRow}
               onChange={(val) =>
@@ -94,7 +99,7 @@ export default function UsersPage() {
   if (isLoading) return <PageLoading />;
   if (isError)
     return <PageError description={(error instanceof ApiError ? error.message : undefined)} />;
-  if (!data || data.length === 0) return <PageEmpty description="No users found" />;
+  if (!data || data.length === 0) return <PageEmpty description="Пользователи не найдены" />;
 
   return (
     <>

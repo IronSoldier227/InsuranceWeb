@@ -56,7 +56,7 @@ export default function AppLayout() {
                 </Typography.Title>
                 <Space>
                     <Typography.Text style={{ color: "rgba(255,255,255,0.85)" }}>
-                        {user?.displayName ?? "Guest"} · {role}
+                        {user?.displayName ?? "Гость"} · {role === "Customer" ? "Клиент" : role === "Manager" ? "Менеджер" : role === "Admin" ? "Администратор" : role}
                     </Typography.Text>
                     <Button type="link" style={{ color: "white", padding: 0 }} onClick={handleLogout}>
                         Выйти

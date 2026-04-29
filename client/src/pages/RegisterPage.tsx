@@ -39,7 +39,7 @@ export default function RegisterPage() {
       if (err instanceof ApiError) {
         setErrorMsg(err.message);
       } else {
-        setErrorMsg('Network error. Please try again.');
+        setErrorMsg('Ошибка сети, попробуйте еще раз');
       }
     } finally {
       setLoading(false);
