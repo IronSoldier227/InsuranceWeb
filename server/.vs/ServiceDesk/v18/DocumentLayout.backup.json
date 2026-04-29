@@ -1,0 +1,742 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\domain\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\domain\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\controllers\\claimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\controllers\\claimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|N:\\\u0421\u0430\u0439\u0442 6\\server\\ServiceDesk.API\\Controllers\\TicketsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\claims\\rejectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\claims\\rejectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\iclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\iclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\claims\\changestatusrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\claims\\changestatusrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\mapping\\claimmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\mapping\\claimmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\claims\\createclaimrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\claims\\createclaimrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\claims\\claimresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\claims\\claimresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\claims\\userbriefresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\claims\\userbriefresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\domain\\claimenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\domain\\claimenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\vehicleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\vehicleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\ivehicleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\ivehicleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\mapping\\vehiclemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\mapping\\vehiclemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\vehicles\\createvehiclerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\vehicles\\createvehiclerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\vehicles\\vehicleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\vehicles\\vehicleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\domain\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\domain\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\domain\\tariff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\domain\\tariff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\controllers\\tariffscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\controllers\\tariffscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\useradminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\useradminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\iuseradminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\iuseradminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\mapping\\usermapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\mapping\\usermapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\users\\updateuserrolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\users\\updateuserrolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\users\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\users\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\tariffs\\setactivetariffrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\tariffs\\setactivetariffrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\tariffs\\createtariffrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\tariffs\\createtariffrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\tariffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\tariffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\services\\itariffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\services\\itariffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\application\\mapping\\tariffmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\application\\mapping\\tariffmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\tariffs\\updatetariffrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\tariffs\\updatetariffrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\tariffs\\tariffresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\tariffs\\tariffresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|N:\\\u041D\u0430 \u0441\u0434\u0430\u0447\u0443\\client\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "N:\\\u0421\u0430\u0439\u0442 6\\server\\ServiceDesk.API\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\\u0421\u0430\u0439\u0442 6\\server\\ServiceDesk.API\\Controllers\\TicketsController.cs",
+              "ToolTip": "N:\\\u0421\u0430\u0439\u0442 6\\server\\ServiceDesk.API\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "..\\..\\\u0421\u0430\u0439\u0442 6\\server\\ServiceDesk.API\\Controllers\\TicketsController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAiwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T19:26:55.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RejectRequest.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\RejectRequest.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Claims\\RejectRequest.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\RejectRequest.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Claims\\RejectRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:34:57.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IClaimService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\IClaimService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\IClaimService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\IClaimService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\IClaimService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:38:27.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClaimService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\ClaimService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\ClaimService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\ClaimService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\ClaimService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T11:00:44.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Program.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Program.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Program.cs*",
+              "RelativeToolTip": "ServiceDesk.API\\Program.cs*",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:18:18.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClaimsController.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\ClaimsController.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Controllers\\ClaimsController.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\ClaimsController.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Controllers\\ClaimsController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwIAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T11:02:41.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Claim.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Domain\\Claim.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Domain\\Claim.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Domain\\Claim.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Domain\\Claim.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:58:49.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChangeStatusRequest.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\ChangeStatusRequest.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Claims\\ChangeStatusRequest.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\ChangeStatusRequest.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Claims\\ChangeStatusRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:34:23.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClaimResponse.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\ClaimResponse.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Claims\\ClaimResponse.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\ClaimResponse.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Claims\\ClaimResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:37:48.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateClaimRequest.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\CreateClaimRequest.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Claims\\CreateClaimRequest.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\CreateClaimRequest.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Claims\\CreateClaimRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:36:29.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClaimMapping.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Mapping\\ClaimMapping.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Mapping\\ClaimMapping.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Mapping\\ClaimMapping.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Mapping\\ClaimMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:38:09.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserBriefResponse.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\UserBriefResponse.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Claims\\UserBriefResponse.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Claims\\UserBriefResponse.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Claims\\UserBriefResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:37:27.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Models\\ApplicationUser.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:24:26.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClaimEnums.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Domain\\ClaimEnums.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Domain\\ClaimEnums.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Domain\\ClaimEnums.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Domain\\ClaimEnums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:58:07.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Data\\DbInitializer.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:27:53.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VehiclesController.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\VehiclesController.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Controllers\\VehiclesController.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\VehiclesController.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Controllers\\VehiclesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:35:17.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VehicleService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\VehicleService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\VehicleService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\VehicleService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\VehicleService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:33:31.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IVehicleService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\IVehicleService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\IVehicleService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\IVehicleService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\IVehicleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:31:11.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "VehicleMapping.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Mapping\\VehicleMapping.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Mapping\\VehicleMapping.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Mapping\\VehicleMapping.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Mapping\\VehicleMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:30:33.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Data\\AppDbContext.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:11:57.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateVehicleRequest.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Vehicles\\CreateVehicleRequest.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Vehicles\\CreateVehicleRequest.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Vehicles\\CreateVehicleRequest.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Vehicles\\CreateVehicleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:29:50.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "VehicleResponse.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Vehicles\\VehicleResponse.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Vehicles\\VehicleResponse.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Vehicles\\VehicleResponse.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Vehicles\\VehicleResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:29:29.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Domain\\Vehicle.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Domain\\Vehicle.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Domain\\Vehicle.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Domain\\Vehicle.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:19:39.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Users\\UserResponse.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Users\\UserResponse.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Users\\UserResponse.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Users\\UserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T13:47:37.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserAdminService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\UserAdminService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\UserAdminService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\UserAdminService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\UserAdminService.cs",
+              "ViewState": "AgIAAA8AAAAAFAfQ76sYwB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T13:56:16.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TariffsController.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\TariffsController.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Controllers\\TariffsController.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\TariffsController.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Controllers\\TariffsController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAABoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:35:21.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserMapping.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Mapping\\UserMapping.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Mapping\\UserMapping.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Mapping\\UserMapping.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Mapping\\UserMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T13:50:58.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Controllers\\UserController.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T14:04:26.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Tariff.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Domain\\Tariff.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Domain\\Tariff.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Domain\\Tariff.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Domain\\Tariff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:50:28.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateUserRoleRequest.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Users\\UpdateUserRoleRequest.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Users\\UpdateUserRoleRequest.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Users\\UpdateUserRoleRequest.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Users\\UpdateUserRoleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T13:48:04.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IUserAdminService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\IUserAdminService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\IUserAdminService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\IUserAdminService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\IUserAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T13:53:35.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\AuthService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAswFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T12:43:16.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\TokenService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\TokenService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\TokenService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T12:42:59.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TariffService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\TariffService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\TariffService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\TariffService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\TariffService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwE0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:16:05.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreateTariffRequest.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Tariffs\\CreateTariffRequest.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Tariffs\\CreateTariffRequest.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Tariffs\\CreateTariffRequest.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Tariffs\\CreateTariffRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:02:06.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SetActiveTariffRequest.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Tariffs\\SetActiveTariffRequest.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Tariffs\\SetActiveTariffRequest.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Tariffs\\SetActiveTariffRequest.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Tariffs\\SetActiveTariffRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:58:21.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Exceptions\\BusinessException.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Exceptions\\BusinessException.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Exceptions\\BusinessException.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Exceptions\\BusinessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:21:00.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ITariffService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\ITariffService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Services\\ITariffService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Services\\ITariffService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Services\\ITariffService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:12:37.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TariffMapping.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Mapping\\TariffMapping.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Application\\Mapping\\TariffMapping.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Application\\Mapping\\TariffMapping.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Application\\Mapping\\TariffMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T11:07:12.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpdateTariffRequest.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Tariffs\\UpdateTariffRequest.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Tariffs\\UpdateTariffRequest.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Tariffs\\UpdateTariffRequest.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Tariffs\\UpdateTariffRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:57:43.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TariffResponse.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Tariffs\\TariffResponse.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Tariffs\\TariffResponse.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Tariffs\\TariffResponse.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Tariffs\\TariffResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:00:07.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Controllers\\AuthController.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAvwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:25:31.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "package.json",
+              "DocumentMoniker": "N:\\\u041D\u0430 \u0441\u0434\u0430\u0447\u0443\\client\\package.json",
+              "RelativeDocumentMoniker": "..\\..\\\u041D\u0430 \u0441\u0434\u0430\u0447\u0443\\client\\package.json",
+              "ToolTip": "N:\\\u041D\u0430 \u0441\u0434\u0430\u0447\u0443\\client\\package.json",
+              "RelativeToolTip": "..\\..\\\u041D\u0430 \u0441\u0434\u0430\u0447\u0443\\client\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T13:38:10.613Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

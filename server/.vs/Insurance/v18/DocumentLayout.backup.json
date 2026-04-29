@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|n:\\\u0430\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\servicedesk.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}|ServiceDesk.API\\ServiceDesk.API.csproj|solutionrelative:servicedesk.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Services\\TokenService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Services\\TokenService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Services\\TokenService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:30:18.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\appsettings.json",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\appsettings.json",
+              "RelativeToolTip": "ServiceDesk.API\\appsettings.json",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T11:30:17.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Services\\ITokenService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Services\\ITokenService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Services\\ITokenService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:30:16.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Program.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Program.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Program.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:26:02.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Services\\IAuthService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Services\\IAuthService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Services\\IAuthService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:23:27.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Middleware\\ExceptionMiddleware.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:21:45.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UnauthorizedException.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Exceptions\\UnauthorizedException.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Exceptions\\UnauthorizedException.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Exceptions\\UnauthorizedException.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Exceptions\\UnauthorizedException.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:21:40.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Models\\ApplicationUser.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Models\\ApplicationUser.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:10:55.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Services\\AuthService.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Services\\AuthService.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Services\\AuthService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:28:09.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Exceptions\\BusinessException.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Exceptions\\BusinessException.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Exceptions\\BusinessException.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Exceptions\\BusinessException.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:21:38.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\DTOs\\Auth\\RegisterRequest.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeToolTip": "ServiceDesk.API\\DTOs\\Auth\\RegisterRequest.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:18:42.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Data\\DbInitializer.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Data\\DbInitializer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:17:54.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Data\\AppDbContext.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Data\\AppDbContext.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:15:35.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\Controllers\\AuthController.cs",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ServiceDesk.API\\Controllers\\AuthController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:13:05.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ServiceDesk.API\\appsettings.Development.json",
+              "ToolTip": "N:\\\u0410\u0432\u0442\u043E\u0441\u0442\u0440\u0430\u0445\u043E\u0432\u0430\u043D\u0438\u0435\\server\\ServiceDesk.API\\appsettings.Development.json",
+              "RelativeToolTip": "ServiceDesk.API\\appsettings.Development.json",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T07:28:14.433Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
