@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using ServiceDesk.API.Application.Mapping;
+using ServiceDesk.API.Application.Services;
 using ServiceDesk.API.Data;
 using ServiceDesk.API.Domain;
 using ServiceDesk.API.DTOs.Tariffs;
@@ -11,11 +12,13 @@ public class TariffService : ITariffService
 {
     private readonly AppDbContext _db;
     private readonly ILogger<TariffService> _logger;
+    private readonly IAuditLogService _auditLog;
 
-    public TariffService(AppDbContext db, ILogger<TariffService> logger)
+    public TariffService(AppDbContext db, ILogger<TariffService> logger, IAuditLogService auditLog)
     {
         _db = db;
         _logger = logger;
+        _auditLog = auditLog;
     }
 
     public async Task<IEnumerable<TariffResponse>> GetAllAsync(bool includeInactive, string role)
@@ -49,6 +52,7 @@ public class TariffService : ITariffService
         _db.Tariffs.Add(tariff);
         await _db.SaveChangesAsync();
 
+        await _auditLog.CreateAsync("system", "Admin", "Создан тариф", "Tariff", tariff.Id, $"{tariff.Name} ({tariff.Price})");
         _logger.LogInformation("Создан тариф: {Name} ({Price})", tariff.Name, tariff.Price);
         return tariff.ToResponse();
     }
@@ -70,6 +74,8 @@ public class TariffService : ITariffService
         tariff.Price = request.Price;
 
         await _db.SaveChangesAsync();
+
+        await _auditLog.CreateAsync("system", "Admin", "Обновлён тариф", "Tariff", id, $"{tariff.Name} ({tariff.Price})");
         _logger.LogInformation("Обновлён тариф: {Id} {Name}", id, tariff.Name);
         return tariff.ToResponse();
     }
@@ -82,6 +88,7 @@ public class TariffService : ITariffService
         tariff.IsActive = request.IsActive;
         await _db.SaveChangesAsync();
 
+        await _auditLog.CreateAsync("system", "Admin", "Изменена активность тарифа", "Tariff", id, $"IsActive={tariff.IsActive}");
         _logger.LogInformation("Тариф {Id} переведён в состояние {IsActive}", id, tariff.IsActive);
         return tariff.ToResponse();
     }

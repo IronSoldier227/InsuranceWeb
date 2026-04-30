@@ -12,5 +12,5 @@ public record CreateClaimRequest
     public int VehicleId { get; set; }
 
     [Required]
-    public string Priority { get; set; }
+    public required string Priority { get; set; }
 }

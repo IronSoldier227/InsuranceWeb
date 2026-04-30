@@ -12,6 +12,8 @@ public static class PolicyMapping
         policy.Claim.TariffId,
         policy.Claim.Tariff.Name,
         policy.Claim.VehicleId,
+        policy.Claim.Vehicle.Make,
+        policy.Claim.Vehicle.Model,
         policy.Claim.Vehicle.PlateNumber,
         policy.Price,
         policy.IsActive,

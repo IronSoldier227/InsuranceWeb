@@ -14,6 +14,8 @@ public class AppDbContext : IdentityDbContext<ApplicationUser>
     public DbSet<Vehicle> Vehicles => Set<Vehicle>();
     public DbSet<Claim> Claims => Set<Claim>();
     public DbSet<Policy> Policies => Set<Policy>();
+    public DbSet<AuditLog> AuditLogs => Set<AuditLog>();
+    public DbSet<Notification> Notifications => Set<Notification>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
@@ -68,6 +70,27 @@ public class AppDbContext : IdentityDbContext<ApplicationUser>
         {
             entity.HasIndex(p => p.PolicyNumber).IsUnique();
             entity.Property(p => p.Price).HasPrecision(18, 2);
+        });
+
+        builder.Entity<AuditLog>(entity =>
+        {
+            entity.Property(a => a.ActorId).IsRequired();
+            entity.Property(a => a.ActorRole).IsRequired().HasMaxLength(50);
+            entity.Property(a => a.Action).IsRequired().HasMaxLength(200);
+            entity.Property(a => a.Subject).IsRequired().HasMaxLength(100);
+            entity.Property(a => a.Details).IsRequired();
+        });
+
+        builder.Entity<Notification>(entity =>
+        {
+            entity.HasOne(n => n.User)
+                  .WithMany()
+                  .HasForeignKey(n => n.UserId)
+                  .OnDelete(DeleteBehavior.Cascade);
+
+            entity.Property(n => n.Title).IsRequired().HasMaxLength(200);
+            entity.Property(n => n.Message).IsRequired();
+            entity.Property(n => n.CreatedAt).IsRequired();
         });
     }
 }

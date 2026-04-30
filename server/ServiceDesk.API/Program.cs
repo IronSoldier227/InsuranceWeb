@@ -87,7 +87,9 @@ builder.Services.AddScoped<ITariffService, TariffService>();
 builder.Services.AddScoped<IUserAdminService, UserAdminService>();
 builder.Services.AddScoped<IVehicleService, VehicleService>();
 builder.Services.AddScoped<IClaimService, ClaimService>();
+builder.Services.AddScoped<INotificationService, NotificationService>();
 builder.Services.AddScoped<IPolicyService, PolicyService>();
+builder.Services.AddScoped<IAuditLogService, AuditLogService>();
 
 // Controllers
 builder.Services.AddControllers();

@@ -17,7 +17,11 @@ export default function PoliciesListPage() {
   const columns: TableColumnsType<PolicyResponse> = [
     { title: 'Номер полиса', dataIndex: 'policyNumber', key: 'policyNumber', width: 180 },
     { title: 'Тариф', dataIndex: 'tariffName', key: 'tariffName' },
-    { title: 'Авто', dataIndex: 'vehiclePlate', key: 'vehiclePlate' },
+    {
+      title: 'Авто',
+      key: 'vehicle',
+      render: (_, record) => `${record.vehicleMake} ${record.vehicleModel} — ${record.vehiclePlate}`,
+    },
     {
       title: 'Стоимость', dataIndex: 'price', key: 'price', width: 140,
       render: (price: number) => `${price.toLocaleString('ru-RU')} ₽`,

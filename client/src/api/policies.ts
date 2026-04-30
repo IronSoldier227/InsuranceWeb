@@ -7,6 +7,8 @@ export interface PolicyResponse {
   tariffId: number;
   tariffName: string;
   vehicleId: number;
+  vehicleMake: string;
+  vehicleModel: string;
   vehiclePlate: string;
   price: number;
   isActive: boolean;

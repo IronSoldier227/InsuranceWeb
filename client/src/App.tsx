@@ -10,8 +10,10 @@ import PoliciesListPage from './pages/customer/PoliciesListPage';
 import QueueNewPage from './pages/manager/QueueNewPage';
 import QueueAssignedPage from './pages/manager/QueueAssignedPage';
 import QueueResolvedPage from './pages/manager/QueueResolvedPage';
+import NotificationsPage from './pages/customer/NotificationsPage';
 import TariffsPage from './pages/admin/TariffsPage';
 import UsersPage from './pages/admin/UsersPage';
+import AuditLogsPage from './pages/admin/AuditLogsPage';
 import PageNotFound from './components/PageNotFound';
 import VehiclesPage from './pages/customer/VehiclesPage';
 
@@ -25,6 +27,7 @@ export default function App() {
         <Route element={<RequireAuth><AppLayout /></RequireAuth>}>
           <Route path="/vehicles" element={<RequireRole roles ={["Customer"]}><VehiclesPage /></RequireRole>} />
           <Route path="/claims" element={<RequireRole roles={["Customer"]}><ClaimPage /></RequireRole>} />
+          <Route path="/notifications" element={<RequireRole roles={["Customer"]}><NotificationsPage /></RequireRole>} />
           <Route path="/policies" element={<RequireRole roles={["Customer"]}><PoliciesListPage /></RequireRole>} />
           <Route path="/claims/:id" element={<RequireRole roles={["Customer"]}><ClaimDetailPage /></RequireRole>} />
           <Route path="/queue/new" element={<RequireRole roles={["Manager"]}><QueueNewPage /></RequireRole>} />
@@ -32,6 +35,7 @@ export default function App() {
           <Route path="/queue/resolved" element={<RequireRole roles={["Manager"]}><QueueResolvedPage /></RequireRole>} />
           <Route path="/admin/tariffs" element={<RequireRole roles={["Admin"]}><TariffsPage /></RequireRole>} />
           <Route path="/admin/users" element={<RequireRole roles={["Admin"]}><UsersPage /></RequireRole>} />
+          <Route path="/admin/audit-logs" element={<RequireRole roles={["Admin"]}><AuditLogsPage /></RequireRole>} />
         </Route>
 
         <Route path="/" element={<Navigate to="/login" replace />} />

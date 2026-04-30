@@ -12,11 +12,15 @@ public class ClaimService : IClaimService
 {
     private readonly AppDbContext _db;
     private readonly ILogger<ClaimService> _logger;
+    private readonly IAuditLogService _auditLog;
+    private readonly INotificationService _notificationService;
 
-    public ClaimService(AppDbContext db, ILogger<ClaimService> logger)
+    public ClaimService(AppDbContext db, ILogger<ClaimService> logger, IAuditLogService auditLog, INotificationService notificationService)
     {
         _db = db;
         _logger = logger;
+        _auditLog = auditLog;
+        _notificationService = notificationService;
     }
 
     public async Task<IEnumerable<ClaimResponse>> GetAllAsync(string userId, string role, bool? unassignedOnly = null, bool? assignedToMe = null, ClaimStatus? status = null)
@@ -96,6 +100,9 @@ public class ClaimService : IClaimService
         _db.Claims.Add(claim);
         await _db.SaveChangesAsync();
 
+        await _auditLog.CreateAsync(authorId, "Customer", "Создана заявка", "Claim", claim.Id,
+            $"Тариф: {tariff.Name}; Авто: {vehicle.Make} {vehicle.Model} {vehicle.PlateNumber}");
+
         var created = await _db.Claims
             .Include(c => c.Tariff).Include(c => c.Vehicle).Include(c => c.Author).Include(c => c.Assignee)
             .FirstAsync(c => c.Id == claim.Id);
@@ -106,7 +113,10 @@ public class ClaimService : IClaimService
 
     public async Task<ClaimResponse> AssignToMeAsync(int id, string managerId)
     {
-        var claim = await _db.Claims.FindAsync(id);
+        var claim = await _db.Claims
+            .Include(c => c.Tariff)
+            .Include(c => c.Vehicle)
+            .FirstOrDefaultAsync(c => c.Id == id);
         if (claim == null) throw new BusinessException("Заявка не найдена");
 
         if (claim.AssigneeId == managerId)
@@ -118,13 +128,20 @@ public class ClaimService : IClaimService
         claim.Status = ClaimStatus.UnderReview;
         await _db.SaveChangesAsync();
 
+        await _auditLog.CreateAsync(managerId, "Manager", "Принял заявку в работу", "Claim", id, "Заявка взята в работу");
+        await _notificationService.CreateAsync(claim.AuthorId, "Ваша заявка находится на рассмотрении", $"Заявка №{id} на тариф {claim.Tariff.Name} для автомобиля" +
+            $" {claim.Vehicle.Make} {claim.Vehicle.Model} {claim.Vehicle.PlateNumber} принята менеджером в работу.", $"/claims/{id}");
         _logger.LogInformation("Менеджер {ManagerId} взял заявку {ClaimId}", managerId, id);
         return await GetByIdAsync(id, managerId, "Manager");
     }
 
     public async Task<ClaimResponse> ChangeStatusAsync(int id, ClaimStatus newStatus, string managerId)
     {
-        var claim = await _db.Claims.FindAsync(id);
+        var claim = await _db.Claims
+            .Include(c => c.Tariff)
+            .Include(c => c.Vehicle)
+            .FirstOrDefaultAsync(c => c.Id == id);
+
         if (claim == null) throw new BusinessException("Заявка не найдена");
         if (claim.AssigneeId != managerId) throw new BusinessException("Доступ запрещён");
         if (claim.Status == newStatus) throw new BusinessException("Статус уже установлен");
@@ -141,6 +158,13 @@ public class ClaimService : IClaimService
         claim.Status = newStatus;
         await _db.SaveChangesAsync();
 
+        await _auditLog.CreateAsync(managerId, "Manager", "Подтверждена заявка", "Claim", id, $"Статус изменён на {newStatus}");
+        await _notificationService.CreateAsync(
+            claim.AuthorId,
+            "Ваша заявка подтверждена",
+            $"Ваша заявка №{id} на тариф {claim.Tariff.Name} для автомобиля {claim.Vehicle.Make} {claim.Vehicle.Model} {claim.Vehicle.PlateNumber} подтверждена.",
+            $"/claims/{id}"
+        );
         _logger.LogInformation("Менеджер {ManagerId} сменил статус заявки {ClaimId} на {Status}", managerId, id, newStatus);
         return await GetByIdAsync(id, managerId, "Manager");
     }
@@ -176,13 +200,17 @@ public class ClaimService : IClaimService
         claim.Status = ClaimStatus.Issued;
         await _db.SaveChangesAsync();
 
+        await _auditLog.CreateAsync(customerId, "Customer", "Оплачен полис", "Claim", id, $"Полис {policy.PolicyNumber} оформлен");
         _logger.LogInformation("Пользователь {CustomerId} оплатил заявку {ClaimId} и полис оформлен", customerId, id);
         return await GetByIdAsync(id, customerId, "Customer");
     }
 
     public async Task<ClaimResponse> RejectAsync(int id, string reason, string managerId)
     {
-        var claim = await _db.Claims.FindAsync(id);
+        var claim = await _db.Claims
+            .Include(c => c.Tariff)
+            .Include(c => c.Vehicle)
+            .FirstOrDefaultAsync(c => c.Id == id);
         if (claim == null) throw new BusinessException("Заявка не найдена");
         if (claim.AssigneeId != managerId) throw new BusinessException("Доступ запрещён");
 
@@ -193,6 +221,9 @@ public class ClaimService : IClaimService
         claim.Description += $"\n[Причина отклонения]: {reason}"; 
         await _db.SaveChangesAsync();
 
+        await _auditLog.CreateAsync(managerId, "Manager", "Отклонена заявка", "Claim", id, $"Причина: {reason}");
+        await _notificationService.CreateAsync(claim.AuthorId, "Ваша заявка отклонена", $"Ваша заявка №{id} на тариф {claim.Tariff.Name}" +
+            $" для автомобиля {claim.Vehicle.Make} {claim.Vehicle.Model} {claim.Vehicle.PlateNumber} отклонена. Причина: {reason}", $"/claims/{id}");
         _logger.LogInformation("Менеджер {ManagerId} отклонил заявку {ClaimId}. Причина: {Reason}", managerId, id, reason);
         return await GetByIdAsync(id, managerId, "Manager");
     }

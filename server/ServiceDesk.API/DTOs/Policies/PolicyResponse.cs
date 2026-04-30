@@ -7,6 +7,8 @@ public record PolicyResponse(
     int TariffId,
     string TariffName,
     int VehicleId,
+    string VehicleMake,
+    string VehicleModel,
     string VehiclePlate,
     decimal Price,
     bool IsActive,

@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Identity;
+using ServiceDesk.API.Application.Services;
 using ServiceDesk.API.DTOs.Users;
 using ServiceDesk.API.Exceptions;
 using ServiceDesk.API.Models;
@@ -9,14 +10,17 @@ public class UserAdminService : IUserAdminService
 {
     private readonly UserManager<ApplicationUser> _userManager;
     private readonly ILogger<UserAdminService> _logger;
+    private readonly IAuditLogService _auditLog;
     private readonly string[] _validRoles = { "Customer", "Manager" };
 
     public UserAdminService(
         UserManager<ApplicationUser> userManager,
-        ILogger<UserAdminService> logger)
+        ILogger<UserAdminService> logger,
+        IAuditLogService auditLog)
     {
         _userManager = userManager;
         _logger = logger;
+        _auditLog = auditLog;
     }
 
     public async Task<IEnumerable<UserResponse>> GetAllAsync()
@@ -63,6 +67,7 @@ public class UserAdminService : IUserAdminService
             throw new BusinessException($"Не удалось назначить новую роль: {errors}");
         }
 
+        await _auditLog.CreateAsync("system", "Admin", "Изменена роль пользователя", "User", null, $"Пользователь {user.DisplayName} ({user.Id}) получил роль {role}");
         _logger.LogInformation("Роль пользователя {UserId} изменена на {Role}", userId, role);
     }
 }

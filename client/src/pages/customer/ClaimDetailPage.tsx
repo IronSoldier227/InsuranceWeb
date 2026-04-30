@@ -133,6 +133,26 @@ export default function ClaimDetailPage() {
         )}
       </Descriptions>
 
+      {claim.status === 'UnderReview' && (
+        <Alert
+          message="Ваша заявка на рассмотрении"
+          description="Менеджер работает над вашей заявкой. Вы получите уведомление, когда примут решение."
+          type="info"
+          showIcon
+          style={{ marginTop: 24 }}
+        />
+      )}
+
+      {claim.status === 'Rejected' && (
+        <Alert
+          message="Заявка отклонена"
+          description="К сожалению, менеджер отклонил вашу заявку. Подробнее можно узнать в комментариях к заявке."
+          type="error"
+          showIcon
+          style={{ marginTop: 24 }}
+        />
+      )}
+
       {claim.status === 'Approved' && (
         <div style={{ marginTop: 24 }}>
           <Alert

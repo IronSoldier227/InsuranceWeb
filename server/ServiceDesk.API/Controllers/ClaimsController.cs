@@ -88,7 +88,18 @@ public class ClaimsController : ControllerBase
     public async Task<ActionResult<ClaimResponse>> ChangeStatus(int id, [FromBody] ChangeStatusRequest request)
     {
         var managerId = User.FindFirstValue(ClaimTypes.NameIdentifier)!;
-        return Ok(await _claimService.ChangeStatusAsync(id, request.Status, managerId));
+        if (!Enum.TryParse<ClaimStatus>(request.Status, true, out var status))
+        {
+            return BadRequest(new ProblemDetails
+            {
+                Status = StatusCodes.Status400BadRequest,
+                Title = "Bad Request",
+                Detail = $"Invalid status value: {request.Status}",
+                Instance = HttpContext.Request.Path
+            });
+        }
+
+        return Ok(await _claimService.ChangeStatusAsync(id, status, managerId));
     }
 
     [HttpPost("{id:int}/pay")]

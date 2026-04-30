@@ -1,6 +1,9 @@
-import { Layout, Menu, Button, Typography, Space } from "antd";
+import { Layout, Menu, Button, Typography, Space, Badge } from "antd";
+import { BellOutlined } from '@ant-design/icons';
+import { useQuery } from '@tanstack/react-query';
 import { Outlet, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
+import { notificationsApi } from "../api/notifications";
 
 const { Header, Sider, Content } = Layout;
 
@@ -19,12 +22,21 @@ const managerMenuItems = [
 const adminMenuItems = [
     { key: "/admin/users", label: "Пользователи" },
     { key: "/admin/tariffs", label: "Тарифы" },
+    { key: "/admin/audit-logs", label: "Аудит" },
 ];
 
 export default function AppLayout() {
     const { user, role, logout } = useAuth();
     const navigate = useNavigate();
     const location = useLocation();
+
+    const { data: notifications = [] } = useQuery({
+        queryKey: ["notifications"],
+        queryFn: notificationsApi.getAll,
+        enabled: role === "Customer",
+    });
+
+    const unreadCount = notifications.filter(notification => !notification.isRead).length;
 
     const menuItems =
         role === "Customer"
@@ -38,6 +50,10 @@ export default function AppLayout() {
     const handleLogout = () => {
         logout();
         navigate("/login");
+    };
+
+    const handleNotificationsClick = () => {
+        navigate('/notifications');
     };
 
     return (
@@ -54,10 +70,20 @@ export default function AppLayout() {
                 <Typography.Title level={4} style={{ color: "white", margin: 0 }}>
                     Автострахование
                 </Typography.Title>
-                <Space>
+                <Space size="middle">
                     <Typography.Text style={{ color: "rgba(255,255,255,0.85)" }}>
                         {user?.displayName ?? "Гость"} · {role === "Customer" ? "Клиент" : role === "Manager" ? "Менеджер" : role === "Admin" ? "Администратор" : role}
                     </Typography.Text>
+                    {role === "Customer" && (
+                        <Badge count={unreadCount} size="small" offset={[0, 8]}>
+                            <Button
+                                type="text"
+                                icon={<BellOutlined style={{ color: 'white', fontSize: 18 }} />}
+                                onClick={handleNotificationsClick}
+                                style={{ color: 'white', padding: 0 }}
+                            />
+                        </Badge>
+                    )}
                     <Button type="link" style={{ color: "white", padding: 0 }} onClick={handleLogout}>
                         Выйти
                     </Button>
