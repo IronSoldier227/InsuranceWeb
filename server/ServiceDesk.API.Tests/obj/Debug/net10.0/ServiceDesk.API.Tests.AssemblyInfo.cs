@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ServiceDesk.API.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+44e67d6583afa0d4ed130e4bab4f3d1bb7cdf611")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9036e1ba245334f6cd6791a0d408c04e5dc12b57")]
 [assembly: System.Reflection.AssemblyProductAttribute("ServiceDesk.API.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ServiceDesk.API.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
