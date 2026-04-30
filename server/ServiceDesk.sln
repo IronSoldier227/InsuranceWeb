@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceDesk.API", "ServiceDesk.API\ServiceDesk.API.csproj", "{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceDesk.API.Tests", "ServiceDesk.API.Tests\ServiceDesk.API.Tests.csproj", "{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,18 @@ Global
 		{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}.Release|x64.Build.0 = Release|Any CPU
 		{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}.Release|x86.ActiveCfg = Release|Any CPU
 		{AEC8441E-FC8D-4B1E-85B5-4A1C08DD44D5}.Release|x86.Build.0 = Release|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Debug|x64.Build.0 = Debug|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Debug|x86.Build.0 = Debug|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Release|x64.ActiveCfg = Release|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Release|x64.Build.0 = Release|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Release|x86.ActiveCfg = Release|Any CPU
+		{AC91F51A-0D04-4982-BA58-F9D985EBB3D7}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

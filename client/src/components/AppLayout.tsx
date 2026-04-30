@@ -77,6 +77,7 @@ export default function AppLayout() {
                     {role === "Customer" && (
                         <Badge count={unreadCount} size="small" offset={[0, 8]}>
                             <Button
+                                aria-label="Открыть уведомления"
                                 type="text"
                                 icon={<BellOutlined style={{ color: 'white', fontSize: 18 }} />}
                                 onClick={handleNotificationsClick}

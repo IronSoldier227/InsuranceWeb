@@ -49,7 +49,7 @@ export const claimsApi = {
   assignedToMe?: boolean; 
   status?: string 
 }) => {
-  // Защита: если прилетел объект контекста TQ (свойство queryKey), игнорируем его
+  
   const isQueryContext = params && 'queryKey' in params;
   const validParams = isQueryContext ? undefined : params;
 
@@ -61,7 +61,7 @@ export const claimsApi = {
   const query = searchParams.toString();
   const url = `/api/claims${query ? '?' + query : ''}`;
   
-  console.log(' claimsApi.getAll →', url); // 👈 Сразу увидишь итоговый URL
+  console.log(' claimsApi.getAll →', url); 
   return apiClient.get<ClaimResponse[]>(url);
 },
 
